@@ -15,7 +15,7 @@ provider "aws" {
 resource "aws_security_group" "web_sg" {
   name        = "secure-web-sg"
   description = "Security group for secure web hosting"
-
+  vpc_id = "vpc-0972d8ad108f1c025"
   ingress {
     description = "HTTP access"
     from_port   = 80
@@ -29,7 +29,7 @@ resource "aws_security_group" "web_sg" {
     from_port   = 22
     to_port     = 22
     protocol    = "tcp"
-    cidr_blocks = ["YOUR_PUBLIC_IP/32"]
+    cidr_blocks = ["49.207.236.8/32"]
   }
 
   egress {
@@ -43,3 +43,4 @@ resource "aws_security_group" "web_sg" {
     Name = "secure-web-sg"
   }
 }
+
