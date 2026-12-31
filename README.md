@@ -42,6 +42,8 @@ This project demonstrates how to provision AWS networking security infrastructur
 
 \## Architecture
 
+!\[AWS Architecture Diagram](architecture/architecture-diagram.jpeg)
+
 
 
 1\. AWS EC2 instance runs Ubuntu Linux.
@@ -134,7 +136,7 @@ Local website HTTP test:
 
 ```bash
 
-curl -I http://localhost
+curl -I http://43.204.111.42
 
 ```
 
@@ -193,6 +195,4 @@ HTTP/1.1 200 OK
 
 
 Cloud \& DevOps Engineering Portfolio
-
-
 
